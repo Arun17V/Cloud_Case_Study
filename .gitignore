@@ -1,0 +1,18 @@
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+
+# Local environment secrets (NEVER commit)
+.env
+.env.*
+!.env.example
+
+# OS & editor files
+.DS_Store
+.vscode/
+.idea/
